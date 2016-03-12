@@ -1,1 +1,1 @@
-Limited functionality Garbage Collector
+Analyse Requirements for GC
